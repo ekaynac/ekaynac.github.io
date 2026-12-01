@@ -9,7 +9,7 @@ AI-leaning full-stack engineer. I build LLM and agent pipelines, computer-vision
 - **InfraMedic** _(private)_ — Safety-first diagnose-and-remediate appliance for heterogeneous infrastructure, with an on-prem LLM analyst.
 - **[Kütüphane](https://github.com/ekaynac/kutuphane)** — A governed knowledge catalog and memory layer that people, agents, and applications read from the same copy.
 - **[Unattended Coding Agents — Auto Dev Cycle → nöbetçi-mcp](https://github.com/ekaynac/auto-dev-cycle)** — Three generations of an unattended coding loop, each measured honestly: build, gate, independent review, merge.
-- **LLMDAP — LLM Directory-bound Access Protection** _(private)_ — Sovereign LLM-agent identity, memory protection, and audited gateway bound to AD/LDAP or OIDC.
+- **LLMDAP — LLM Directory-bound Access Protection** _(private)_ — Agentic AI governance gateway: agents' LLM calls and tool use bound to AD/LDAP or OIDC identities, explainable and audited.
 - **[AI Radar Pulse](https://github.com/ekaynac/onprem-ai-adoption-radar)** — New AI models, papers, repositories, and news, collected, triaged, and ranked every two hours, fully unattended.
 - **[Homelab — Proxmox Platform](https://lab.tensorenes.com)** _(private)_ — Infrastructure-as-documentation home server with GPU containers and zero open ports.
 - **[Küre Dizgi — Sphere Poetry Typesetting](https://github.com/ekaynac/kure-dizgi)** — Offline editor that lays a poem out on a sphere and projects it onto printed book pages.
