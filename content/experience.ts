@@ -14,7 +14,7 @@ export const experience: Experience[] = [
       "Led an industrial-safety vision platform: zero-shot OWLv2 detection, ByteTrack tracking, and face anonymization emitting signed violation events, deployed on NVIDIA Jetson and RTX via TensorRT.",
       "Built Kütüphane, an open-source governed knowledge catalog and agent memory layer: every item carries its write-path provenance and model-use rights, agents propose over MCP, and only a person accepts, by passkey.",
       "Designed LLMDAP, an agentic AI governance gateway that binds every agent's LLM calls and tool access to AD/LDAP or OIDC identities with Casbin authorization, envelope encryption, and a tamper-evident audit trail.",
-      "Built InfraMedic solo (1,000+ merged PRs): a diagnose-and-remediate appliance for heterogeneous infrastructure with an on-prem LLM analyst, a policy-gated remediation path, and an operator console.",
+      "Built InfraMedic solo: a diagnose-and-remediate appliance for heterogeneous infrastructure with an on-prem LLM analyst, a policy-gated remediation path, and an operator console.",
       "Built and measured three generations of unattended coding agents (Auto Dev Cycle, its Go rewrite, nöbetçi-mcp): 24 InfraMedic tasks in 19 days at ~$2 builder cost each, and a hidden-test referee that drove the decision to retire the rewrite.",
     ],
     tech: [

@@ -30,7 +30,7 @@ export const projects: Project[] = [
     oneLiner:
       "Agentic AI governance gateway: agents' LLM calls and tool use bound to AD/LDAP or OIDC identities, explainable and audited.",
     description:
-      "A proprietary TypeScript/Node agentic AI governance gateway (v3.2) that makes every LLM-agent session run as a real corporate identity. Binds agent memory, configuration, and tool access to Active Directory (LDAP) or OIDC, with deny-by-default Casbin authorization, per-identity AES-256-GCM envelope-encrypted memory, key rotation, and a hash-chained, signed audit trail. Ships an LLM gateway with host-side model attestation, behavioural canaries (refusal, anchor, and drift probes), and identity-scoped RAG, plus a governed model bridge (chat, embeddings, rerank, and schema-typed decisions) with subject-bound caller authentication and per-call credential leases. Releases are signed images, and two internal security-audit rounds were closed before v2.0. Runs entirely on-premise with no mandatory external service; InfraMedic and Kütüphane route every model call through it.",
+      "A proprietary TypeScript/Node agentic AI governance gateway (latest major release v3) that makes every LLM-agent session run as a real corporate identity. Binds agent memory, configuration, and tool access to Active Directory (LDAP) or OIDC, with deny-by-default Casbin authorization, per-identity AES-256-GCM envelope-encrypted memory, key rotation, and a hash-chained, signed audit trail. Ships an LLM gateway with host-side model attestation, behavioural canaries (refusal, anchor, and drift probes), and identity-scoped RAG, plus a governed model bridge (chat, embeddings, rerank, and schema-typed decisions) with subject-bound caller authentication and per-call credential leases. Releases are signed images, and two internal security-audit rounds were closed before v2.0. Runs entirely on-premise with no mandatory external service; InfraMedic and Kütüphane route every model call through it.",
     role: "Author",
     tech: [
       "TypeScript", "Node.js", "Casbin", "LDAP/Active Directory",
@@ -42,7 +42,7 @@ export const projects: Project[] = [
     featured: true,
     private: true,
     highlights: [
-      "Per-identity envelope encryption, deny-by-default Casbin, and a signed hash-chained audit trail, fully on-prem (v3.2).",
+      "Per-identity envelope encryption, deny-by-default Casbin, and a signed hash-chained audit trail, fully on-prem (v3).",
       "Governed model bridge with host-side attestation, drift canaries, and per-call credential leases; every model call in InfraMedic and Kütüphane passes through it.",
     ],
   },
@@ -95,7 +95,7 @@ export const projects: Project[] = [
     oneLiner:
       "Safety-first diagnose-and-remediate appliance for heterogeneous infrastructure, with an on-prem LLM analyst.",
     description:
-      "A Python platform that diagnoses managed infrastructure through a typed pipeline of immutable models (device registry, observations, signals, findings, run manifests). Platform adapters (VMware vCenter, Zabbix, Proxmox, HPE iLO, Linux, HPE StoreOnce, Axis) feed deterministic detectors; an LLM analyst narrates signals into findings after pseudonymization and redaction, with sensitivity-aware routing that keeps restricted devices off cloud models and drops every cloud route when the appliance is air-gapped. Encrypted secrets use audited just-in-time leases, remediation runs as sagas behind a deny-by-default policy gate and a sandbox, and an operator console covers the fleet, investigations, approvals, model releases, and audit. Kobra runs ad-hoc device-audit sessions with session-scoped credentials and an audit receipt. Prompts are tuned by a nightly, budget-bounded DSPy/GEPA sweep against fixed suites, every model call goes through LLMDAP, and reference knowledge is read from Kütüphane. Conformance and safety suites guarantee secret values never leak into registry rows, audit records, manifests, or logs. Designed and built solo at Mega Bilgisayar (1,000+ merged pull requests, release 0.3.20); newer changes are delegated to nöbetçi-mcp.",
+      "A Python platform that diagnoses managed infrastructure through a typed pipeline of immutable models (device registry, observations, signals, findings, run manifests). Platform adapters (VMware vCenter, Zabbix, Proxmox, HPE iLO, Linux, HPE StoreOnce, Axis) feed deterministic detectors; an LLM analyst narrates signals into findings after pseudonymization and redaction, with sensitivity-aware routing that keeps restricted devices off cloud models and drops every cloud route when the appliance is air-gapped. Encrypted secrets use audited just-in-time leases, remediation runs as sagas behind a deny-by-default policy gate and a sandbox, and an operator console covers the fleet, investigations, approvals, model releases, and audit. Kobra runs ad-hoc device-audit sessions with session-scoped credentials and an audit receipt. Prompts are tuned by a nightly, budget-bounded DSPy/GEPA sweep against fixed suites, every model call goes through LLMDAP, and reference knowledge is read from Kütüphane. Conformance and safety suites guarantee secret values never leak into registry rows, audit records, manifests, or logs. Designed and built solo at Mega Bilgisayar; newer changes are delegated to nöbetçi-mcp.",
     role: "Sole creator (Mega Bilgisayar)",
     tech: ["Python", "LLMDAP", "DSPy", "SQLite", "vCenter", "Zabbix", "Proxmox", "pytest"],
     links: {},
@@ -105,7 +105,7 @@ export const projects: Project[] = [
     private: true,
     highlights: [
       "Deny-by-default policy gate, saga-based remediation, and purpose-bound secret leases with TTL and a full audit trail.",
-      "1,000+ merged PRs; an on-prem LLM analyst that pseudonymizes before any prompt and fails closed for restricted or air-gapped devices.",
+      "An on-prem LLM analyst that pseudonymizes before any prompt and fails closed for restricted or air-gapped devices.",
     ],
   },
   {
@@ -133,7 +133,7 @@ export const projects: Project[] = [
     oneLiner:
       "A governed knowledge catalog and memory layer that people, agents, and applications read from the same copy.",
     description:
-      "An on-prem, air-gap-capable catalog and agent memory service: books, notes, rules, and skills, each carrying who wrote it (taken from the write path, never from a claim), who accepted it, where it applies, and what a model may do with it. Agents connect over MCP (search, cited answers, notes, links, code-citation checks, outcomes, signed packages) and applications over MCP or HTTP. Agents only propose; a person changes a note's standing, on the CLI with a separate database credential or by passkey on a phone. Notes are immutable and rollback is an event with a cause; rights, AI-input, and egress are checked before every embedding, rerank, and answer, and a local-only book never reaches a cloud route because every model call goes through LLMDAP. Skills are scanned at ingest; exports carry origin and rights. Python on PostgreSQL with hybrid search, Apache-2.0; v1.0 released November 2026. InfraMedic reads its reference knowledge through it, and nöbetçi-mcp uses it as project memory.",
+      "An on-prem, air-gap-capable catalog and agent memory service: books, notes, rules, and skills, each carrying who wrote it (taken from the write path, never from a claim), who accepted it, where it applies, and what a model may do with it. Agents connect over MCP (search, cited answers, notes, links, code-citation checks, outcomes, signed packages) and applications over MCP or HTTP. Agents only propose; a person changes a note's standing, on the CLI with a separate database credential or by passkey on a phone. Notes are immutable and rollback is an event with a cause; rights, AI-input, and egress are checked before every embedding, rerank, and answer, and a local-only book never reaches a cloud route because every model call goes through LLMDAP. Skills are scanned at ingest; exports carry origin and rights. Python on PostgreSQL with hybrid search, Apache-2.0; latest major release v1. InfraMedic reads its reference knowledge through it, and nöbetçi-mcp uses it as project memory.",
     role: "Sole creator (Mega Bilgisayar)",
     tech: ["Python", "PostgreSQL", "MCP", "OIDC", "WebAuthn", "LLMDAP", "Docker"],
     links: { repo: "https://github.com/ekaynac/kutuphane" },
