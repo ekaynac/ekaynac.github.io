@@ -123,7 +123,7 @@
     {
       "slug": "onprem-ai-adoption-radar",
       "name": "AI Radar Pulse",
-      "oneLiner": "New AI models, papers, repositories, and news, collected, triaged, and ranked every two hours, fully unattended.",
+      "oneLiner": "New AI models, papers, repositories, and news, collected, triaged, and ranked every day, fully unattended.",
       "tech": [
         "Python",
         "React",
@@ -303,7 +303,7 @@
       "period": "Sep 2021 – Sep 2023",
       "current": false,
       "highlights": [
-        "Teknofest International UAV Competition finalist (2021 and 2022); deployed FP16-quantized YOLOv5 on Jetson Xavier for real-time aerial perception and published an ~11,500-image UAV detection dataset for open-source use."
+        "Teknofest International UAV Competition finalist (2021 and 2022); deployed FP16-quantized YOLOv5 on Jetson Xavier for real-time aerial perception and published a ~24,800-image public UAV detection dataset."
       ]
     }
   ],

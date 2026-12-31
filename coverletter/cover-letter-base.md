@@ -33,7 +33,7 @@
 
 **LLM / agents.** [Portal stack: aggregating MCP gateway, per-identity namespaced tool catalogs, vLLM agent with per-turn embedding-retrieved tools, confirmation-gated writes — all on-prem. LLMDAP: Casbin authz, envelope-encrypted agent memory, tamper-evident audit. Auto Dev Cycle: a self-driving plan-build-review-deploy loop; GLM-flash writes code via OpenRouter, a local Qwen on a DGX Spark (vLLM) sweeps, frontier models only plan/review/audit on subscriptions. It develops InfraMedic: 24 tasks (59 PRs) in 19 days, ~$2 builder cost per task, ~17x under the same tokens at Claude API pricing. Intelligence Desk: deterministic scoring over LLM vibes, every number cited, weekly calls scored in public. InfraMedic: on-prem LLM analyst that pseudonymizes before any prompt and fails closed for restricted devices.]
 
-**Computer vision / edge.** [Led the OHS vision platform: zero-shot OWLv2 + ByteTrack + face anonymization on Jetson/RTX via TensorRT, signed violation webhooks; Teknofest UAV finalist ×2; FP16 TensorRT deployment; ~11,500-image open-source dataset; ICAT 2022 co-authored medical-CV paper.]
+**Computer vision / edge.** [Led the OHS vision platform: zero-shot OWLv2 + ByteTrack + face anonymization on Jetson/RTX via TensorRT, signed violation webhooks; Teknofest UAV finalist ×2; FP16 TensorRT deployment; public ~24,800-image dataset; ICAT 2022 co-authored medical-CV paper.]
 
 **Full-stack / product delivery.** [SIMS: 10 microservices, 4 languages, Redis event bus, MCP assistant. Etch-A-Chat: React Native + Skia collaborative canvas, 5 services on EKS. Polemik Yayınları's live site on React + Strapi. This CV/site/README pipeline itself: typed dataset → generated artifacts, tested in CI.]
 

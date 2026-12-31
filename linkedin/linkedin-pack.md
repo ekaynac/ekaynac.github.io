@@ -29,7 +29,7 @@ I build AI systems end to end — from LLM and agent pipelines to the production
 
 Right now I'm an AI / Software Engineer at Mega Bilgisayar, building fully on-prem AI platforms: an MCP gateway and vLLM agent for our internal portal, and an industrial-safety vision pipeline on NVIDIA Jetson (zero-shot OWLv2, ByteTrack, face anonymization). I built InfraMedic solo, a diagnose-and-remediate appliance for heterogeneous infrastructure (vCenter, Zabbix, Proxmox and more) with an on-prem LLM analyst. Around it sit two more products I designed: LLMDAP, an agentic AI governance gateway that binds AI agents to AD/LDAP or OIDC identities and governs every model call, and Kütüphane, an open-source governed knowledge catalog and agent memory where agents propose and only a person accepts. I also build and measure unattended coding agents: the first Auto Dev Cycle shipped 24 InfraMedic tasks in 19 days at ~$2 builder cost each; when measurement showed its Go rewrite was 14x slower than plain agent loops, I stopped it and published the post-mortem.
 
-Before this, as an AI Intern in Mia Teknoloji's AI R&D team I engineered end-to-end LLM agent pipelines (RAG, function calling, embeddings), shipped a production SQL-generation pipeline with a 3-tier fallback, and built a Turkish translation pipeline using Zemberek morphology — earning a 100/100 internship evaluation. Earlier I worked on real-time computer vision for fixed-wing UAVs (Teknofest International UAV Competition finalist, 2021 & 2022) and curated an ~11,500-image open-source detection dataset.
+Before this, as an AI Intern in Mia Teknoloji's AI R&D team I engineered end-to-end LLM agent pipelines (RAG, function calling, embeddings), shipped a production SQL-generation pipeline with a 3-tier fallback, and built a Turkish translation pipeline using Zemberek morphology — earning a 100/100 internship evaluation. Earlier I worked on real-time computer vision for fixed-wing UAVs (Teknofest International UAV Competition finalist, 2021 & 2022) and curated a public ~24,800-image detection dataset.
 
 My graduation project, SIMS, is a 10-microservice platform (PHP/Laravel, Node.js, Python, React) with an MCP-powered AI assistant. Outside work I run a Proxmox homelab with GPU containers and zero open ports (it serves tensorenes.com), and I built the live website of Polemik Yayınları, the publishing house where I edit poetry, plus Küre Dizgi, an open-source tool that typesets a poem on a sphere. I'm comfortable across the stack — LLMs and computer vision, the microservices and infra behind them, and modern web/mobile front-ends.
 
@@ -74,7 +74,7 @@ Internship · Jun 2024 – Aug 2024 · Ankara, Türkiye
 2021 – 2023 · Ankara, Türkiye
 ```
 • Teknofest International UAV Competition finalist (2021 & 2022); deployed FP16-quantized YOLOv5 on Jetson Xavier for real-time aerial perception.
-• Curated and published an ~11,500-image (8,815 train / 2,650 validation) UAV detection dataset for open-source use.
+• Curated and published a public ~24,800-image (21,978 train / 2,834 validation) UAV detection dataset.
 ```
 
 ---
@@ -125,7 +125,7 @@ Unattended Coding Agents (Auto Dev Cycle → nöbetçi-mcp) — Three generation
 LLMDAP — Agentic AI governance gateway binding agents to AD/LDAP or OIDC identities (Casbin authz, envelope encryption, signed audit, governed model bridge with attestation and credential leases), latest major release v3. TypeScript, Node.js. [Private repo]
 ```
 ```
-AI Radar Pulse — New AI models, papers, repositories, and news, collected, triaged, and ranked every two hours, fully unattended; rules over classifier-answered facts with visible reasons, RSS, a daily Telegram digest, and a watchdog. Python. → ekaynac.github.io/onprem-ai-adoption-radar
+AI Radar Pulse — New AI models, papers, repositories, and news, collected, triaged, and ranked every day, fully unattended; rules over classifier-answered facts with visible reasons, RSS, a daily Telegram digest, and a watchdog. Python. → ekaynac.github.io/onprem-ai-adoption-radar
 ```
 ```
 Homelab — Infrastructure-as-documentation Proxmox VE platform: ZFS, tested PBS backups, GPU in unprivileged LXC, Cloudflare Tunnel ingress with zero forwarded ports, Tailscale admin access. Hosts tensorenes.com, the LLMDAP demo, and CI runners. [Private repo]
