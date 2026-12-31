@@ -63,7 +63,7 @@ export const experience: Experience[] = [
     current: false,
     employmentType: "volunteer",
     highlights: [
-      "Teknofest International UAV Competition finalist (2021 and 2022); deployed FP16-quantized YOLOv5 on Jetson Xavier for real-time aerial perception and published an ~11,500-image UAV detection dataset for open-source use.",
+      "Teknofest International UAV Competition finalist (2021 and 2022); deployed FP16-quantized YOLOv5 on Jetson Xavier for real-time aerial perception and published a ~24,800-image public UAV detection dataset.",
     ],
     tech: ["YOLOv5", "TensorRT", "Jetson Xavier", "OpenCV", "Python"],
   },

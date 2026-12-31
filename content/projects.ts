@@ -71,9 +71,9 @@ export const projects: Project[] = [
     slug: "onprem-ai-adoption-radar",
     name: "AI Radar Pulse",
     oneLiner:
-      "New AI models, papers, repositories, and news, collected, triaged, and ranked every two hours, fully unattended.",
+      "New AI models, papers, repositories, and news, collected, triaged, and ranked every day, fully unattended.",
     description:
-      "An unattended Python pipeline that collects new uploads from 30 lab organizations on Hugging Face, daily papers, fast-rising GitHub repositories, and lab and practitioner news every two hours, then ranks them in four lanes. A low-cost classifier answers facts about each item (event type, repository type, paper topic, whether it ships code or weights) and readable rules turn those facts into a ranking whose reasons are shown; when the classifier is down, the rules take over visibly. Quantizations and re-uploads are told apart from real releases by base-model tags, with no model call. Publishes a static site, RSS feeds, and a JSON feed, sends a daily Telegram digest with one-sentence Turkish explanations from a homelab worker, and runs a dead-man watchdog that alerts on stale publishes, empty lanes, failing sources, and degraded triage. It began as an on-prem AI adoption radar and intelligence platform (capacity planner, benchmark triangulation, MCP server); those layers were retired in November 2026 in favour of this narrower, cheaper tool.",
+      "An unattended Python pipeline that collects new uploads from 30 lab organizations on Hugging Face, daily papers, fast-rising GitHub repositories, and lab and practitioner news every day, then ranks them in four lanes. A low-cost classifier answers facts about each item (event type, repository type, paper topic, whether it ships code or weights) and readable rules turn those facts into a ranking whose reasons are shown; when the classifier is down, the rules take over visibly. Quantizations and re-uploads are told apart from real releases by base-model tags, with no model call. Publishes a static site, RSS feeds, and a JSON feed, sends a daily Telegram digest with one-sentence Turkish explanations from a homelab worker, and runs a dead-man watchdog that alerts on stale publishes, empty lanes, failing sources, and degraded triage. It began as an on-prem AI adoption radar and intelligence platform (capacity planner, benchmark triangulation, MCP server); those layers were retired in November 2026 in favour of this narrower, cheaper tool.",
     role: "Creator",
     tech: ["Python", "React", "Hugging Face API", "GitHub Actions", "Telegram Bot API", "Playwright"],
     links: {
@@ -86,7 +86,7 @@ export const projects: Project[] = [
     private: false,
     highlights: [
       "Ranks every item by readable rules over classifier-answered facts, shows the reasons, and keeps filtered-out items visible.",
-      "Two-hourly unattended publishing with RSS, a Telegram digest, and a watchdog that names any failing source.",
+      "Daily unattended publishing with RSS, a Telegram digest, and a watchdog that names any failing source.",
     ],
   },
   {
@@ -196,9 +196,9 @@ export const projects: Project[] = [
   {
     slug: "teknofest-siha-dataset",
     name: "Teknofest SİHA Dataset",
-    oneLiner: "Open-source ~11,500-image UAV detection dataset (Teknofest 2022).",
+    oneLiner: "Public ~24,800-image UAV detection dataset (Teknofest 2022).",
     description:
-      "An open-source aerial-vehicle detection dataset (8,815 training / 2,650 validation images) curated from flight footage and published in YOLOv5 format for the Teknofest 2022 Combat UAV competition, by Meturone's OTUS UCAV subteam.",
+      "A public aerial-vehicle detection dataset (21,978 training / 2,834 validation images) curated from 42 flight videos, mostly public footage, and published in YOLOv5 format for the Teknofest 2022 Combat UAV competition, by Meturone's OTUS UCAV subteam.",
     role: "Curator",
     tech: ["YOLOv5", "Computer Vision", "Dataset"],
     links: { repo: "https://github.com/ekaynac/Teknofest-SIHA-dataset" },

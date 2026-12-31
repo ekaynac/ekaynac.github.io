@@ -37,7 +37,7 @@ _Tech:_ YOLOv5, OpenCV, NVIDIA Jetson, TensorRT, Python
 
 ### Computer Vision Team Member — Meturone (Fixed-wing UAV Team)
 2021-09 – 2023-09 · Ankara, Türkiye · volunteer
-- Teknofest International UAV Competition finalist (2021 and 2022); deployed FP16-quantized YOLOv5 on Jetson Xavier for real-time aerial perception and published an ~11,500-image UAV detection dataset for open-source use.
+- Teknofest International UAV Competition finalist (2021 and 2022); deployed FP16-quantized YOLOv5 on Jetson Xavier for real-time aerial perception and published a ~24,800-image public UAV detection dataset.
 _Tech:_ YOLOv5, TensorRT, Jetson Xavier, OpenCV, Python
 
 ### Perception Team Member — METU Formula Racing — Driverless
@@ -69,10 +69,10 @@ Co-developed a privacy-focused messaging app where users exchange hand-drawn vec
 _Tech:_ React Native, Expo, Skia, Socket.io, MongoDB, Redis, RabbitMQ, Kubernetes, AWS EKS, pnpm, Turborepo
 
 ### AI Radar Pulse ⭐
-New AI models, papers, repositories, and news, collected, triaged, and ranked every two hours, fully unattended. — https://github.com/ekaynac/onprem-ai-adoption-radar
-An unattended Python pipeline that collects new uploads from 30 lab organizations on Hugging Face, daily papers, fast-rising GitHub repositories, and lab and practitioner news every two hours, then ranks them in four lanes. A low-cost classifier answers facts about each item (event type, repository type, paper topic, whether it ships code or weights) and readable rules turn those facts into a ranking whose reasons are shown; when the classifier is down, the rules take over visibly. Quantizations and re-uploads are told apart from real releases by base-model tags, with no model call. Publishes a static site, RSS feeds, and a JSON feed, sends a daily Telegram digest with one-sentence Turkish explanations from a homelab worker, and runs a dead-man watchdog that alerts on stale publishes, empty lanes, failing sources, and degraded triage. It began as an on-prem AI adoption radar and intelligence platform (capacity planner, benchmark triangulation, MCP server); those layers were retired in November 2026 in favour of this narrower, cheaper tool.
+New AI models, papers, repositories, and news, collected, triaged, and ranked every day, fully unattended. — https://github.com/ekaynac/onprem-ai-adoption-radar
+An unattended Python pipeline that collects new uploads from 30 lab organizations on Hugging Face, daily papers, fast-rising GitHub repositories, and lab and practitioner news every day, then ranks them in four lanes. A low-cost classifier answers facts about each item (event type, repository type, paper topic, whether it ships code or weights) and readable rules turn those facts into a ranking whose reasons are shown; when the classifier is down, the rules take over visibly. Quantizations and re-uploads are told apart from real releases by base-model tags, with no model call. Publishes a static site, RSS feeds, and a JSON feed, sends a daily Telegram digest with one-sentence Turkish explanations from a homelab worker, and runs a dead-man watchdog that alerts on stale publishes, empty lanes, failing sources, and degraded triage. It began as an on-prem AI adoption radar and intelligence platform (capacity planner, benchmark triangulation, MCP server); those layers were retired in November 2026 in favour of this narrower, cheaper tool.
 - Ranks every item by readable rules over classifier-answered facts, shows the reasons, and keeps filtered-out items visible.
-- Two-hourly unattended publishing with RSS, a Telegram digest, and a watchdog that names any failing source.
+- Daily unattended publishing with RSS, a Telegram digest, and a watchdog that names any failing source.
 _Tech:_ Python, React, Hugging Face API, GitHub Actions, Telegram Bot API, Playwright
 
 ### InfraMedic ⭐
@@ -113,8 +113,8 @@ A pipeline combining YOLOv5 detection with classical image processing (segmentat
 _Tech:_ Python, YOLOv5, OpenCV, Jupyter
 
 ### Teknofest SİHA Dataset
-Open-source ~11,500-image UAV detection dataset (Teknofest 2022). — https://github.com/ekaynac/Teknofest-SIHA-dataset
-An open-source aerial-vehicle detection dataset (8,815 training / 2,650 validation images) curated from flight footage and published in YOLOv5 format for the Teknofest 2022 Combat UAV competition, by Meturone's OTUS UCAV subteam.
+Public ~24,800-image UAV detection dataset (Teknofest 2022). — https://github.com/ekaynac/Teknofest-SIHA-dataset
+A public aerial-vehicle detection dataset (21,978 training / 2,834 validation images) curated from 42 flight videos, mostly public footage, and published in YOLOv5 format for the Teknofest 2022 Combat UAV competition, by Meturone's OTUS UCAV subteam.
 _Tech:_ YOLOv5, Computer Vision, Dataset
 
 ### FanzinApp (private)
